@@ -9,8 +9,9 @@
     - ### Support Vector for Regression (SVR)
     - ### Decision Tree Regression
     - ### Random Forest Regression
-
-    #### Equation for simple linear regression
+    ---
+    ### Simple Linear Regression
+    Equation for simple linear regression
     ```bash
         ŷ = b + mx
 
@@ -19,7 +20,7 @@
         m = Slope coefficient
         x = Independent variable (Input or feature)
     ```
-
+    ---
     ### Multiple Linear Regression
     MLR predict single continous outcome using two or more input variables at the same time.
     Each input get its own coefficient.
@@ -30,7 +31,7 @@
 
         ŷ: The dependent (outcome) variable, you wanted to predict.
         X1,X2,Xn: Independent variables
-        b0: The intercept (constant)
-        b1,b2,b3: slope coefficient
+        b0: The y-intercept (constant)
+        b1,b2,bn: slope coefficient
     ```
     The model tyically estimate these coefficient using Ordinary Least Squuared (OLS), which minimize the sum of squared differences between actual and predicated values.
