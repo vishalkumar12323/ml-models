@@ -35,3 +35,6 @@
         b1,b2,bn: slope coefficient
     ```
     The model tyically estimate these coefficient using Ordinary Least Squuared (OLS), which minimize the sum of squared differences between actual and predicated values.
+
+    ### Polynomial Linear Regression
+    
